@@ -163,16 +163,16 @@ mission: turn curiosity into code
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 14 hrs 4 mins
+Total Time: 12 hrs 44 mins
 
-Python       4 hrs 56 mins         ████████░░░░░░░░░░░░░░░░░   31.62 %
-Markdown     3 hrs 51 mins         ██████▒░░░░░░░░░░░░░░░░░░   24.69 %
-HTML         2 hrs 55 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.73 %
-TypeScript   1 hr 47 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.44 %
-Other        1 hr 33 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.97 %
-JSON         13 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.41 %
-YAML         11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.22 %
-CSS          2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
+Python       4 hrs 36 mins         ████████▒░░░░░░░░░░░░░░░░   33.42 %
+HTML         2 hrs 55 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.23 %
+Markdown     2 hrs 53 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.90 %
+TypeScript   1 hr 47 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   12.97 %
+Other        1 hr 3 mins           ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 %
+JSON         11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.41 %
+YAML         11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.38 %
+CSS          2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
 ```
 
 <!--END_SECTION:waka-->
