@@ -163,16 +163,16 @@ mission: turn curiosity into code
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 8 hrs 31 mins
+Total Time: 6 hrs 58 mins
 
-Python       2 hrs 49 mins         ███████░░░░░░░░░░░░░░░░░░   28.10 %
-Markdown     2 hrs 2 mins          █████░░░░░░░░░░░░░░░░░░░░   20.34 %
-Bash         1 hr 34 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.62 %
-Other        1 hr 31 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   15.21 %
-Java         46 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 %
-JavaScript   23 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 %
-C#           14 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.38 %
-JSON         12 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.12 %
+Python       2 hrs 6 mins          ██████▒░░░░░░░░░░░░░░░░░░   24.89 %
+Bash         1 hr 34 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.54 %
+Other        1 hr 30 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.71 %
+Markdown     1 hr 25 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.88 %
+Java         46 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.13 %
+JavaScript   23 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 %
+C#           14 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.82 %
+TypeScript   10 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.14 %
 ```
 
 <!--END_SECTION:waka-->
