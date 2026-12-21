@@ -163,12 +163,11 @@ mission: turn curiosity into code
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 42 mins
+Total Time: 21 mins
 
-Other      1 hr 38 mins          █████████████████▒░░░░░░░   69.76 %
-Markdown   21 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   15.00 %
-Python     12 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.78 %
-C#         9 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.45 %
+Other    4 hrs                 ███████████████████████░░   91.78 %
+Python   12 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.74 %
+C#       9 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 %
 ```
 
 <!--END_SECTION:waka-->
