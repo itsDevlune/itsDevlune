@@ -165,8 +165,8 @@ mission: turn curiosity into code
 ```txt
 Total Time: 18 mins
 
-Other   3 hrs 4 mins          ██████████████████████▓░░   90.71 %
-C#      18 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.29 %
+Other   2 hrs 57 mins         ██████████████████████▓░░   90.38 %
+C#      18 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.62 %
 ```
 
 <!--END_SECTION:waka-->
