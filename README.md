@@ -165,7 +165,7 @@ mission: turn curiosity into code
 ```txt
 Total Time: 0 secs
 
-Other   2 hrs 57 mins         █████████████████████████   100.00 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
